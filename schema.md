@@ -30,7 +30,7 @@
 + index on `address, unique: true`
 + index on `price`
 + index on `owner_id, unique:true`
-+ homeowner_id references `users`
++ owner_id references `users`
 
 ## `saves` 
 
