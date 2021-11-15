@@ -2,7 +2,7 @@ Welcome to the Zillow wiki!
 
 # Zillow Proposal
 
-[Zillow Heroku]() (this link doesn't work yet :P)
+[Zillow Heroku]() 
 
 + [MVP List](mvp-list)
 + [Schema](schema)
