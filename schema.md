@@ -21,7 +21,7 @@
 | `address`  |  string |  not null, indexed, unique |
 |  `price` |  integer | not null, indexed  |
 |  `composition` |  string |  not null |
-|  `image_url` |  string | not null  |
+|  `imgUrl` |  string | not null  |
 |  `created_at` | datetime  | not null  |
 |  `updated_at` |  datetime | not null  |
 
