@@ -11,7 +11,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
-## `homes` 
+## `properties` 
 
 |  column name |  data type | details  |
 |---|---|---|
@@ -41,7 +41,7 @@
 |  `updated_at` |  datetime | not null  |
 
 + `user_id` references `users`
-+ `home_id` references `homes`
++ `home_id` references `properties`
 + index on `[:house_id, :user_id], unique: true`
 
 
