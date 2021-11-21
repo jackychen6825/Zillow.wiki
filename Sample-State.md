@@ -2,46 +2,43 @@
 
 {
   entities: {
-    properties: {
-      1: {
-        id: 1,
-        price: 1000000,
-        address: "1919 Colonial Road, Brooklyn NY, 11228",
-        layout: "3 bedrooms 3 bathrooms",
-        listingType: "sale",
-        ownerId: 1
-      },
+    homes: {
       2: {
-        price: 1200000,
-        address: "779 Berkshire Road, Brooklyn NY, 11225",
-        layout: "5 bedrooms 3 bathrooms",
-        listingType: "sale",
-        ownerId: 12
-      },
-      3: {
-        price: 1600,
-        address: "349 Columbus Road, Brooklyn NY, 11220",
-        layout: "1 bedroom 1 bathroom",
-        listingType: "rental",
-        ownerId: 15
+        id: 2,
+        address: "11 Colonial Road, Brooklyn, NY 11228",
+        latitude: 43.1923791,
+        longitude: -65.8123789,
+        city: "Brooklyn",
+        state: "NY",
+        zipcode: 11228, 
+        bedrooms: 4,
+        bathrooms: 4,
+        sqft: 3000,
+        description: "This elegant single family home sits on a tree-lined street in highly desirable Bay Ridge, just minutes to Littleton Academy elementary, Heritage High School, downtown Littleton & Brooklyn center...",
+        year_built: 1999,
+        price: 1000000,
+        for_sale: true,
+        seller_id: 81
       }
     },
-    users: {},
-    saves: {
-        1: {
-           homeId: 1, 
-           userId: 22
-        }, 
-        13: {
-           homeId: 12, 
-           userId: 19
-        }
+    users: {
+      56: {
+        id: 56,
+        email: "jacky@gmail.com"
+      },
+      27: {
+        id: 27,
+        email: "james@gmail.com"
+      }
     }
   },
   ui: {
-    loading: true/false,
-    modal: true/false
+    loading: true/false
   },
-  errors: { login: ["Incorrect username/password combination"]},
-  session: { currentUserId: 63 }
+  errors: {
+    sessionErrors: ["Incorrect username/password combination"],
+    homeForm: ["Home information cannot be blank"],
+    search: ["Address is out of bounds or doesn't exist"]
+  },
+  session: { currentUserId: 56 }
 }
